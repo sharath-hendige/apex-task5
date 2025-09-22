@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Store - Demo Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Apex Store</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Welcome to Apex Store</h2>
+    <p>Your one-stop shop for modern web solutions</p>
+    <button onclick="showMessage()">Shop Now</button>
+  </section>
+
+  <!-- Product Section -->
+  <section class="products">
+    <h2>Our Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product 1" loading="lazy">
+        <h3>Product 1</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Product 1')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product 2" loading="lazy">
+        <h3>Product 2</h3>
+        <p>$35</p>
+        <button onclick="addToCart('Product 2')">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200" alt="Product 3" loading="lazy">
+        <h3>Product 3</h3>
+        <p>$50</p>
+        <button onclick="addToCart('Product 3')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 ApexPlanet Software Pvt Ltd. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
